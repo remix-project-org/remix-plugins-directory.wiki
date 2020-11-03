@@ -1,1 +1,1 @@
-Plugins and desriptions
+Plugins and descriptions
